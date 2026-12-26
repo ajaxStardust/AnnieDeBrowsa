@@ -7,7 +7,7 @@ namespace Adb\Model;
  *
  * Normalizes paths across different hosting environments:
  * - /www/wwwroot/transformative.lan → transformative.lan
- * - /home/admin/web/transformative.click/public_html → transformative.click
+ * - /home/admin/web/transform.dufospy.com/public_html → transform.dufospy.com
  * - /var/www/domain.tld → domain.tld
  */
 class PathNormalizer
@@ -16,7 +16,7 @@ class PathNormalizer
      * Extract the meaningful domain/project name from a filesystem path
      *
      * @param string $path Full filesystem path
-     * @return string Project name (e.g., "transformative.lan", "transformative.click")
+     * @return string Project name (e.g., "transformative.lan", "transform.dufospy.com")
      */
     public static function extractProjectName($path = null)
     {
@@ -48,7 +48,7 @@ class PathNormalizer
      *
      * Examples:
      * - /www/wwwroot/transformative.lan/src/View/Main.page.php -> /transformative.lan/src/View/Main.page.php
-     * - /home/admin/web/transformative.click/public_html/src/View/Main.page.php -> /transformative.click/src/View/Main.page.php
+     * - /home/admin/web/transform.dufospy.com/public_html/src/View/Main.page.php -> /transform.dufospy.com/src/View/Main.page.php
      */
     public static function normalizeDisplayPath($path)
     {

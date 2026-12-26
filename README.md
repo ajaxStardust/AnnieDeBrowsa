@@ -31,7 +31,7 @@ This will create a full project in the specified <directory>, ready to browse bo
 **Try it out!** 
 I feel like it's pretty basic, and potentially useful to your production flow tool chain. I've done my best to make it pretty from 2009. 
 
-> _Check lines 37-40 of the i_am_become_url.sh if you want to tweak the URL converter thing to point to your dev server for example instead of mine at transformative.click, as it is. You may use that for testing if you wish ..._
+> _Check lines 37-40 of the i_am_become_url.sh if you want to tweak the URL converter thing to point to your dev server for example instead of mine at transform.dufospy.com, as it is. You may use that for testing if you wish ..._
 
 ## Usage
 Use case tutorial type video on YouTube about [AnnieDeBrowsa](https://www.youtube.com/watch?v=6Aup8_JgBsY)
@@ -64,7 +64,7 @@ For more details, refer to the [transform.sh script](https://raw.githubuserconte
 
 ## Demo
 
-View a live demo at [transformative.click](https://transformative.click).
+View a live demo at [transform.dufospy.com](https://transform.dufospy.com).
 
 ## Support
 

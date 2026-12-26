@@ -19,7 +19,7 @@ error_reporting(E_ALL);
 define('NS2', __NAMESPACE__);
 define('NS2_ROOT', dirname(__DIR__));
 $page_heading = 'Template - Doctype TAILWIND CSS local with jQuery';
-$title = $page_heading . ' | transformative.click';
+$title = $page_heading . ' | transform.dufospy.com';
 
 require NS2_ROOT . '/vendor/autoload.php';
 require NS2_ROOT . '/public/doctype/tachyons.doctype.php';  // DOCTYPE USING TACHYONS ends with open element, BODY

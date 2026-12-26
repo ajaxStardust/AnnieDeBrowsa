@@ -97,7 +97,7 @@
 						Developer&apos;s easy
 						<a
 							class="text-blue-600 hover:underline"
-							href="https://transformative.click"
+							href="https://transform.dufospy.com"
 							target="_blank"
 							rel="noopener noreferrer"
 							>PREVIEW</a
@@ -107,13 +107,13 @@
 					<p>
 						Debug quickly with
 						<a
-							href="https://transformative.click"
+							href="https://transform.dufospy.com"
 							target="_blank"
 							rel="noopener noreferrer"
 							>Firebug-Lite</a
 						>. PLUS: System Path to HTTP
 						<a
-							href="https://transformative.click/public/default.php"
+							href="https://transform.dufospy.com/public/default.php"
 							target="_blank"
 							rel="noopener noreferrer"
 							>URL Transformation</a
@@ -154,7 +154,7 @@
 			</a>
 		</p>
 		<p>
-			<a href="https://transformative.click" target="_blank" rel="noopener noreferrer">
+			<a href="https://transform.dufospy.com" target="_blank" rel="noopener noreferrer">
 				Look under 🇮 here for other Iterations
 			</a>
 		</p>

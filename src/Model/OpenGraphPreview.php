@@ -48,7 +48,7 @@ class OpenGraphPreview
                 CURLOPT_TIMEOUT => 8,
                 CURLOPT_CONNECTTIMEOUT => 5,
                 CURLOPT_SSL_VERIFYPEER => true,
-                CURLOPT_USERAGENT => 'AnnieDeBrowsa/1.0 (+https://transformative.click)',
+                CURLOPT_USERAGENT => 'AnnieDeBrowsa/1.0 (+https://transform.dufospy.com)',
                 CURLOPT_HTTPHEADER => [
                     'Accept: text/html,application/xhtml+xml',
                 ],
@@ -67,7 +67,7 @@ class OpenGraphPreview
             'http' => [
                 'method' => 'GET',
                 'timeout' => 8,
-                'header' => "User-Agent: AnnieDeBrowsa/1.0 (+https://transformative.click)\r\nAccept: text/html,application/xhtml+xml\r\n",
+                'header' => "User-Agent: AnnieDeBrowsa/1.0 (+https://transform.dufospy.com)\r\nAccept: text/html,application/xhtml+xml\r\n",
             ],
             'ssl' => [
                 'verify_peer' => true,

@@ -27,10 +27,10 @@
 
     <p class="f6 lh-copy">
       Click
-      <a href="https://transformative.click/public/index.php" target="_blank">Show-Controls</a>
+      <a href="https://transform.dufospy.com/public/index.php" target="_blank">Show-Controls</a>
       for <strong>Firebug-Lite</strong>.<br>
       Terminal →
-      <a href="https://transformative.click/public/default.php" target="_blank">URL Transformation</a>
+      <a href="https://transform.dufospy.com/public/default.php" target="_blank">URL Transformation</a>
     </p>
 
     <cite class="f7 i">
