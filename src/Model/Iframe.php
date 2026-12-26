@@ -65,11 +65,7 @@ class Iframe
         $frameTitle = $this->frameTitle;
         /* create the string for the iFrame title */
 
-        if (isset($this->chopUrl) && strlen($this->chopUrl) > 1) {
-            $this->pagetitle = $this->server_name . '/' . $this->chopUrl . '/' . $this->chop_trim;
-        } else {
-            $this->pagetitle = $this->server_name . '/' . $this->chop_trim;
-        }
+        $this->pagetitle = 'Annie DeBrowsa — Any-Dir Browser';
         $this->Iframecomps = [
             'pagetitle' => $this->pagetitle,
             'frameTitle' => $frameTitle,

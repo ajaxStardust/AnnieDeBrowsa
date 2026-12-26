@@ -29,7 +29,7 @@ sleep 2
 
         # Check if HOSTNAME is set in the SYSTEM ENV and valid. Uncomment next line to define HOSTNAME here instead. tweak with MYHostname
         # HOSTNAME='localhost.localdomain'
-        MYHOSTNAME='transformative.click' #OR WHATEVER you want it to be here is where you can define
+        MYHOSTNAME='transform.dufospy.com' #OR WHATEVER you want it to be here is where you can define
         # ADBPATH='anniedebrowsa' #eg the developer setup default
 
 if [ -z "$ADBPATH" ]; then
